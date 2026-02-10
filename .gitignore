@@ -17,6 +17,9 @@ frontend/dist/
 .DS_Store
 Thumbs.db
 
+# Claude
+.claude/
+
 # Python virtualenv
 venv/
 .venv/
