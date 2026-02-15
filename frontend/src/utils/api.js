@@ -1,5 +1,7 @@
+const API_BASE = import.meta.env.VITE_API_URL || '';
+
 export async function identifySpecies(imageBase64, mimeType = 'image/jpeg') {
-  const response = await fetch('/api/identify', {
+  const response = await fetch(`${API_BASE}/api/identify`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
