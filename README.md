@@ -1,4 +1,5 @@
 <div align="center">
+<img width="156" height="175" alt="Favicon-Snap" src="https://github.com/user-attachments/assets/316fa2ef-2f31-4e7e-bd34-7195c6e15f35" />
 
 # SpeciSnap
 
