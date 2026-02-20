@@ -1,32 +1,65 @@
+<div align="center">
+
 # SpeciSnap
 
-AI-powered species identification app. Upload or snap a photo of any animal, plant, or flower and get instant identification with detailed info.
-Returns species name, scientific name, type, confidence, description, habitat, diet/plant type, fun facts, similar species, and Wikipedia links.
+**AI-powered species identification — snap a photo, get instant answers.**
+
+Identify any animal, plant, flower, or fungi in seconds. Upload an image or use your camera and SpeciSnap will return the species name, scientific classification, habitat, diet, fun facts, similar species, and more.
+
+[![Live App](https://img.shields.io/badge/Try%20It-specisnap.vercel.app-4CAF50?style=for-the-badge)](https://specisnap.vercel.app)
+
+</div>
+
+---
+
+## What It Does
+
+Point your camera (or drop an image) at any living thing and SpeciSnap will:
+
+- Identify the **species** with a confidence score
+- Return the **common name, scientific name**, and classification type
+- Provide a **description**, habitat, and diet/plant type
+- Surface **fun facts** and **similar species** when confidence is low
+- Pull in **Wikipedia images and links** for deeper reading
+
+---
 
 ## Features
 
-- **Instant Species ID** — Upload a photo or use your camera to identify animals, plants, flowers, and fungi
-- **Detailed Info** — Get common name, scientific name, habitat, diet, fun facts, and confidence scores
-- **Similar Species** — When confidence is low, see alternative species it could be
-- **Wikipedia Enrichment** — Automatically pulls images and links from Wikipedia
-- **Mobile App (PWA)** — Install on your phone for a native app experience with camera access
-- **Drag & Drop** — Drag images directly into the app or click to browse
+| Feature | Description |
+|---|---|
+| Instant Identification | Upload a photo or use your camera for real-time species ID |
+| Detailed Results | Scientific name, habitat, diet, fun facts, and confidence score |
+| Similar Species | Alternative suggestions shown when confidence is lower |
+| Wikipedia Enrichment | Automatically pulls images and links from Wikipedia |
+| Install as App | Works as a Progressive Web App (PWA) — installable on any phone |
+| Drag & Drop | Drag images directly into the browser window |
+
+---
 
 ## Tech Stack
 
-| Layer | Tech |
-|-------|------|
+| Layer | Technology |
+|---|---|
 | Frontend | React + Vite + Tailwind CSS v4 |
 | Backend | Python + FastAPI |
-| AI | Google Gemini 2.0 Flash (Vision) |
-| Info enrichment | Wikipedia REST API |
-| Mobile | Progressive Web App (PWA) |
+| AI Model | Google Gemini 2.0 Flash (Vision) |
+| Enrichment | Wikipedia REST API |
+| Deployment | Progressive Web App (PWA) |
 
-## Install as Mobile App
+---
 
-SpeciSnap is a Progressive Web App — you can install it on your phone:
+## Using SpeciSnap
 
-1. Open the app URL in Chrome (Android) or Safari (iOS)
-2. **Android**: Tap the "Install App" button in the header, or tap the browser menu > "Add to Home Screen"
-3. **iOS**: Tap the Share button > "Add to Home Screen"
-4. The app will appear on your home screen and work like a native app with full camera access
+No download or sign-up required. Just open the app in your browser and start identifying species.
+
+To install it on your phone as a native-feeling app:
+
+- **Android** — tap the **Install App** button in the header, or use the browser menu > *Add to Home Screen*
+- **iOS** — tap the Share button, then *Add to Home Screen*
+
+---
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
