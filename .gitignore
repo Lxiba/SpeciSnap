@@ -1,23 +1,16 @@
-# Dependencies
 frontend/node_modules/
 __pycache__/
 *.pyc
 
-# Environment
 backend/.env
-
-# Build output
 frontend/dist/
 
-# IDE
 .vscode/
 .idea/
 .vs/
 
-# OS
 .DS_Store
 Thumbs.db
 
-# Python virtualenv
 venv/
 .venv/
