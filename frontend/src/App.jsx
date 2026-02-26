@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import ImageUpload from './components/ImageUpload';
 import CameraCapture from './components/CameraCapture';
@@ -149,6 +150,7 @@ function App() {
       )}
 
       <Footer />
+      <Analytics />
     </div>
   );
 }
