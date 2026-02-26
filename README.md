@@ -7,7 +7,7 @@
 
 Identify any animal, plant, flower, or fungi in seconds. Upload an image or use your camera and SpeciSnap will return the species name, scientific classification, habitat, diet, fun facts, similar species, and more.
 
-[![Live App](https://img.shields.io/badge/Try%20It-specisnap.vercel.app-4CAF50?style=for-the-badge)](https://specisnap.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-4CAF50?style=for-the-badge&logoColor=white)](https://specisnap.vercel.app)
 
 </div>
 
